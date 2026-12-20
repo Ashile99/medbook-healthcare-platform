@@ -1,36 +1,37 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# MedBook — Healthcare Appointment & Doctor Rating Platform
+
+A full-stack healthcare web platform enabling patients to discover doctors, book appointments, complete payments, and share verified reviews.
+
+> **Design Case Study:** [View the full UI/UX breakdown on Behance](https://www.behance.net/gallery/251607419/MedBookHealthcare-Appointment-Doctor-Rating-Platform)
+
+## Features
+- Doctor discovery with specialty and rating visibility
+- End-to-end appointment scheduling flow
+- Integrated payment workflow and verified patient reviews
+- Responsive UI translated directly from Figma prototypes
+
+## Tech Stack
+- **Framework:** Next.js (App Router)
+- **Language:** TypeScript
+- **Styling:** PostCSS / Tailwind CSS
+- **Design:** Figma, Adobe Photoshop
 
 ## Getting Started
 
-First, run the development server:
-
 ```bash
+git clone https://github.com/Ashile99/medbook-healthcare-platform.git
+cd medbook-healthcare-platform
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Roadmap
+- [ ] Resolve ESLint rules and restore green CI pipeline
+- [ ] Add live demo deployment on Vercel
+- [ ] Expand doctor filtering by availability and location
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## License
+Distributed under the MIT License. See `LICENSE` for details.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Contact
+Ashil Edakkodan — [Behance](https://www.behance.net/aslashil) · [GitHub](https://github.com/Ashile99)
